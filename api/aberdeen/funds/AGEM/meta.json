@@ -48,13 +48,13 @@
   "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$42.87",
-  "value": 42.87,
-  "asOfDate": "Nov 27 2026"
+  "display": "$44.13",
+  "value": 44.129,
+  "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null
+  "display": "0.12%",
+  "value": 0.12
  },
  "aum": {
   "display": "$333.20 M",
@@ -63,8 +63,8 @@
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 2.73,
-  "dividendYieldText": "2.73%",
+  "dividendYield": 2.65,
+  "dividendYieldText": "2.65%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": 3.71,
   "secYieldText": "3.71%",
@@ -139,9 +139,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 97,
-  "asOfDate": "2026-11-30",
-  "asOf": "Nov 30 2026",
+  "totalRows": 100,
+  "asOfDate": "2026-12-01",
+  "asOf": "Dec 01 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -150,8 +150,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 448,
-  "asOf": "Nov 30 2026",
+  "totalRows": 449,
+  "asOf": "Dec 01 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
