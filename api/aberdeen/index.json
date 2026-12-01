@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T04:58:25Z",
- "catalogReadAt": "2026-12-01T04:58:25Z",
+ "generatedAt": "2026-12-01T06:37:56Z",
+ "catalogReadAt": "2026-12-01T06:37:56Z",
  "source": {
   "provider": "abrdn ETFs",
   "site": "https://www.aberdeeninvestments.com",
@@ -83,7 +83,7 @@
     "week52Low": 29.768,
     "week52High": 40.059,
     "range52w": 57.38,
-    "range52wClose": 35.6728,
+    "range52wClose": 35.673,
     "range52wAsOf": "2026-11-30",
     "range52wSince": null,
     "range52wBasis": "Close",
