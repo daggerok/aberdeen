@@ -2,7 +2,7 @@
  "ticker": "SGOL",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4332,
+ "totalRows": 4333,
  "headers": [
   "Date",
   "Close",

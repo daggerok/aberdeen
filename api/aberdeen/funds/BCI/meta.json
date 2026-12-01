@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-bloomberg-all-commodity-strategy-k-1-free-etf-us0032611040",
-  "nav": 0,
-  "navDate": "2026-11-27"
+  "nav": 23.3957,
+  "navDate": "2026-11-30"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.26
  },
  "nav": {
-  "display": "$0.00",
-  "value": 0,
-  "asOfDate": "Nov 27 2026"
+  "display": "$23.40",
+  "value": 23.3957,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
   "display": "$23.57",
@@ -57,9 +57,9 @@
   "value": null
  },
  "aum": {
-  "display": "$3,179.12 M",
-  "value": 3179115384.02,
-  "asOfDate": "Nov 27 2026",
+  "display": "$3,157.25 M",
+  "value": 3157252524.89,
+  "asOfDate": "Nov 30 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -148,8 +148,8 @@
   ],
   "pageSize": 250,
   "totalRows": 31,
-  "asOfDate": "2026-11-27",
-  "asOf": "Nov 27 2026",
+  "asOfDate": "2026-11-30",
+  "asOf": "Nov 30 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -160,8 +160,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2429,
-  "asOf": "Nov 27 2026",
+  "totalRows": 2430,
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

@@ -22,8 +22,8 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-emerging-markets-dividend-active-etf-us00384x3017",
-  "nav": 0,
-  "navDate": "2026-11-27"
+  "nav": 44.0743,
+  "navDate": "2026-11-30"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$0.00",
-  "value": 0,
-  "asOfDate": "Nov 27 2026"
+  "display": "$44.07",
+  "value": 44.0743,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
   "display": "$42.87",
@@ -57,9 +57,9 @@
   "value": null
  },
  "aum": {
-  "display": "$322.49 M",
-  "value": 322490454.9,
-  "asOfDate": "Nov 27 2026",
+  "display": "$333.20 M",
+  "value": 333195824.9,
+  "asOfDate": "Nov 30 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -140,8 +140,8 @@
   ],
   "pageSize": 250,
   "totalRows": 97,
-  "asOfDate": "2026-11-27",
-  "asOf": "Nov 27 2026",
+  "asOfDate": "2026-11-30",
+  "asOf": "Nov 30 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -150,8 +150,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 447,
-  "asOf": "Nov 27 2026",
+  "totalRows": 448,
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

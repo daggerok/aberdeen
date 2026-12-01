@@ -22,8 +22,8 @@
   "assetClass": "Fixed Income",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-ultra-short-municipal-income-active-etf-us0030222741",
-  "nav": 0,
-  "navDate": "2026-11-27"
+  "nav": 26.0382,
+  "navDate": "2026-11-30"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.25
  },
  "nav": {
-  "display": "$0.00",
-  "value": 0,
-  "asOfDate": "Nov 27 2026"
+  "display": "$26.04",
+  "value": 26.0382,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
   "display": "$26.03",
@@ -57,9 +57,9 @@
   "value": null
  },
  "aum": {
-  "display": "$61.59 M",
-  "value": 61589216.2,
-  "asOfDate": "Nov 27 2026",
+  "display": "$61.61 M",
+  "value": 61606743.47,
+  "asOfDate": "Nov 30 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -164,8 +164,8 @@
   ],
   "pageSize": 250,
   "totalRows": 75,
-  "asOfDate": "2026-11-27",
-  "asOf": "Nov 27 2026",
+  "asOfDate": "2026-11-30",
+  "asOf": "Nov 30 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -174,8 +174,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 278,
-  "asOf": "Nov 27 2026",
+  "totalRows": 279,
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
