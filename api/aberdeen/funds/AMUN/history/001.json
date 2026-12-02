@@ -2,7 +2,7 @@
  "ticker": "AMUN",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 280,
+ "totalRows": 281,
  "headers": [
   "Date",
   "Close",
@@ -1689,6 +1689,12 @@
    "Close": "25.975",
    "Adj Close": "25.98",
    "Volume": "15400"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "Close": "25.969999",
+   "Adj Close": "25.97",
+   "Volume": "1009"
   }
  ]
 }

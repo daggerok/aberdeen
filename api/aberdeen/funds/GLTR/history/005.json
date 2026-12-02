@@ -2,7 +2,7 @@
  "ticker": "GLTR",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4051,
+ "totalRows": 4052,
  "headers": [
   "Date",
   "Close",
@@ -315,6 +315,12 @@
    "Close": "151.059998",
    "Adj Close": "151.06",
    "Volume": "79400"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "Close": "154.449997",
+   "Adj Close": "154.45",
+   "Volume": "119648"
   }
  ]
 }
