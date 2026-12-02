@@ -57,9 +57,9 @@
   "value": 0.03
  },
  "aum": {
-  "display": "$61.61 M",
-  "value": 61606743.47,
-  "asOfDate": "Nov 30 2026",
+  "display": "$61.44 M",
+  "value": 61440543.66,
+  "asOfDate": "Dec 01 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -164,8 +164,8 @@
   ],
   "pageSize": 250,
   "totalRows": 76,
-  "asOfDate": "2026-12-01",
-  "asOf": "Dec 01 2026",
+  "asOfDate": "2026-12-02",
+  "asOf": "Dec 02 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -174,8 +174,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 279,
-  "asOf": "Nov 30 2026",
+  "totalRows": 280,
+  "asOf": "Dec 01 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
