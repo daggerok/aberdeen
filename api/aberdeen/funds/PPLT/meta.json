@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-physical-platinum-shares-etf-us0032601066",
-  "nav": 12.02677,
-  "navDate": "2026-11-30"
+  "nav": 12.03245,
+  "navDate": "2026-12-01"
  },
  "legalStructure": "1933 Act",
  "identifiers": {
@@ -44,8 +44,8 @@
  },
  "nav": {
   "display": "$12.03",
-  "value": 12.02677,
-  "asOfDate": "Nov 30 2026"
+  "value": 12.03245,
+  "asOfDate": "Dec 01 2026"
  },
  "marketPrice": {
   "display": "$11.86",
@@ -53,13 +53,13 @@
   "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "-1.39%",
-  "value": -1.39
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$1,505.15 M",
-  "value": 1505150652.58,
-  "asOfDate": "Nov 30 2026",
+  "display": "$1,505.86 M",
+  "value": 1505860650.38,
+  "asOfDate": "Dec 01 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
