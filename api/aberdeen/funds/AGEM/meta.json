@@ -22,8 +22,8 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-emerging-markets-dividend-active-etf-us00384x3017",
-  "nav": 44.2342,
-  "navDate": "2026-12-01"
+  "nav": 44.1735,
+  "navDate": "2026-12-02"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,28 +43,28 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$44.23",
-  "value": 44.2342,
-  "asOfDate": "Dec 01 2026"
+  "display": "$44.17",
+  "value": 44.1735,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$44.51",
-  "value": 44.507,
-  "asOfDate": "Dec 01 2026"
+  "display": "$44.32",
+  "value": 44.322,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "0.62%",
-  "value": 0.62
+  "display": "0.34%",
+  "value": 0.34
  },
  "aum": {
-  "display": "$334.40 M",
-  "value": 334404672.22,
-  "asOfDate": "Dec 01 2026",
+  "display": "$333.95 M",
+  "value": 333945809.32,
+  "asOfDate": "Dec 02 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 2.63,
-  "dividendYieldText": "2.63%",
+  "dividendYield": 2.64,
+  "dividendYieldText": "2.64%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": 3.71,
   "secYieldText": "3.71%",
@@ -139,9 +139,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 100,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "totalRows": 99,
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -150,8 +150,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 450,
-  "asOf": "Dec 02 2026",
+  "totalRows": 451,
+  "asOf": "Dec 03 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

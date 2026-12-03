@@ -2,7 +2,7 @@
  "ticker": "BCI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 2432,
+ "totalRows": 2433,
  "headers": [
   "Date",
   "Close",

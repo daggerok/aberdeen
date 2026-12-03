@@ -22,8 +22,8 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-international-small-cap-active-etf-us0030222667",
-  "nav": 34.1878,
-  "navDate": "2026-12-01"
+  "nav": 34.3892,
+  "navDate": "2026-12-02"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,28 +43,28 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$34.19",
-  "value": 34.1878,
-  "asOfDate": "Dec 01 2026"
+  "display": "$34.39",
+  "value": 34.3892,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$34.27",
-  "value": 34.268,
-  "asOfDate": "Dec 01 2026"
+  "display": "$34.51",
+  "value": 34.513,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "0.23%",
-  "value": 0.23
+  "display": "0.36%",
+  "value": 0.36
  },
  "aum": {
-  "display": "$66.09 M",
-  "value": 66088275.58,
-  "asOfDate": "Dec 01 2026",
+  "display": "$66.48 M",
+  "value": 66477573.36,
+  "asOfDate": "Dec 02 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 0.81,
-  "dividendYieldText": "0.81%",
+  "dividendYield": 0.8,
+  "dividendYieldText": "0.80%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": null,
   "secYieldText": "—",
@@ -115,9 +115,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 55,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "totalRows": 54,
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -126,8 +126,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 282,
-  "asOf": "Dec 02 2026",
+  "totalRows": 283,
+  "asOf": "Dec 03 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
