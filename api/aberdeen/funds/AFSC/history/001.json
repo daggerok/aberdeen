@@ -2,7 +2,7 @@
  "ticker": "AFSC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 452,
+ "totalRows": 453,
  "headers": [
   "Date",
   "Close",
@@ -2720,7 +2720,13 @@
    "Date": "Dec 03 2026",
    "Close": "36.014999",
    "Adj Close": "36.01",
-   "Volume": "98"
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "35.9589",
+   "Adj Close": "35.96",
+   "Volume": "67"
   }
  ]
 }

@@ -22,7 +22,7 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-emerging-markets-dividend-active-etf-us00384x3017",
-  "nav": 0,
+  "nav": 44.5275,
   "navDate": "2026-12-03"
  },
  "legalStructure": "1940 Act",
@@ -43,8 +43,8 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$0.00",
-  "value": 0,
+  "display": "$44.53",
+  "value": 44.5275,
   "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
@@ -53,13 +53,13 @@
   "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null
+  "display": "0.57%",
+  "value": 0.57
  },
  "aum": {
-  "display": "$333.95 M",
-  "value": 333945809.32,
-  "asOfDate": "Dec 02 2026",
+  "display": "$336.62 M",
+  "value": 336622177.49,
+  "asOfDate": "Dec 03 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -139,9 +139,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 99,
-  "asOfDate": "2026-12-03",
-  "asOf": "Dec 03 2026",
+  "totalRows": 98,
+  "asOfDate": "2026-12-04",
+  "asOf": "Dec 04 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -150,8 +150,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 451,
-  "asOf": "Dec 03 2026",
+  "totalRows": 452,
+  "asOf": "Dec 04 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

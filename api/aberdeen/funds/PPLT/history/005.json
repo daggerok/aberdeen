@@ -2,7 +2,7 @@
  "ticker": "PPLT",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4252,
+ "totalRows": 4253,
  "headers": [
   "Date",
   "Close",
@@ -1518,9 +1518,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "12.345",
+   "Close": "12.35",
    "Adj Close": "12.35",
-   "Volume": "2634973"
+   "Volume": "4861400"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "12.48",
+   "Adj Close": "12.48",
+   "Volume": "2547835"
   }
  ]
 }
