@@ -22,8 +22,8 @@
   "assetClass": "Fixed Income",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-ultra-short-municipal-income-active-etf-us0030222741",
-  "nav": 25.9675,
-  "navDate": "2026-12-03"
+  "nav": 25.9709,
+  "navDate": "2026-12-04"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -44,22 +44,22 @@
  },
  "nav": {
   "display": "$25.97",
-  "value": 25.9675,
-  "asOfDate": "Dec 03 2026"
+  "value": 25.9709,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$26.01",
-  "value": 26.01,
-  "asOfDate": "Dec 03 2026"
+  "display": "$25.98",
+  "value": 25.98,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "0.16%",
-  "value": 0.16
+  "display": "0.04%",
+  "value": 0.04
  },
  "aum": {
-  "display": "$61.44 M",
-  "value": 61439671.49,
-  "asOfDate": "Dec 03 2026",
+  "display": "$61.45 M",
+  "value": 61447703.13,
+  "asOfDate": "Dec 04 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
