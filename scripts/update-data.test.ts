@@ -531,6 +531,11 @@ ok(JSON.stringify(divs('AGEM')) === JSON.stringify([2, null, null, null, 0, fals
 ok(JSON.stringify(divs('SGOL')) === JSON.stringify([null, null, null, null, null, null, null, null]), 'SGOL dividend keys ' + JSON.stringify(divs('SGOL')));
 ok(a.funds.every(f => typeof f.metrics.athPrice === 'number' && /^daily closes since \\d{4}-\\d{2}-\\d{2}$/.test(f.metrics.athBasis)), 'swing ATH and its basis');
 ok(/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$/.test(a.generatedAt) && a.catalogReadAt === a.generatedAt, 'stamp ' + a.generatedAt);
+// ranges.json (shared price-ranges block) from the same daily chart (the request counts above, no extra one); the zero-diff rerun below covers its bytes
+// (snap reads every api json). The mock's daily closes rise 0.005 a day from 40 on 2024-01-02 to 44.985 on 2026-09-25: 1W to 2Y covered, 3Y and longer null
+const ranges = await readJ('api/aberdeen/ranges.json');
+ok(JSON.stringify([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]) === JSON.stringify([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AGEM', 'BCD', 'SGOL']]), 'ranges.json shape');
+ok(JSON.stringify(ranges.ranges.AGEM) === JSON.stringify({ asOf: '2026-09-25', close: 44.985, since: '2024-01-02', low: [44.95, 44.83, 44.525, 44.065, 43.16, 41.335, null, null, null], high: [44.985, 44.985, 44.985, 44.985, 44.985, 44.985, null, null, null] }), 'AGEM price ranges ' + JSON.stringify(ranges.ranges.AGEM));
 const text = await snap();
 await Bun.sleep(1100);
 ok(await run() === 0, 'run 2');
@@ -595,10 +600,12 @@ ok(!(await Bun.file('api/aberdeen/update-state.json').exists()), 'full run did n
     await passes(`ok(await run() === 0, 'run 1');
 const before = await snap('/AGEM/');
 const beforeRow = JSON.stringify(await row('AGEM'));
+const ranges = await Bun.file('api/aberdeen/ranges.json').text();
 S.navAdd = 1; S.fail = (u) => u.includes('/chart/AGEM');
 const out = await run();
 ok(out === 0, 'exit ' + out);
 ok(before === await snap('/AGEM/'), 'AGEM files changed although Yahoo failed');
+ok(ranges === await Bun.file('api/aberdeen/ranges.json').text(), 'ranges.json changed although the AGEM chart failed and the other charts are the same');
 ok(beforeRow === JSON.stringify(await row('AGEM')), 'AGEM row changed');
 ok((await meta('BCD')).nav.value === 39.9448, 'BCD still updated');`);
   });
