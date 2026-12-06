@@ -171,6 +171,10 @@ Blank individual inputs mean **inherit**, not clear. To clear a file's ticker re
 
 `TICKERS` combines with all other filters. Excluded and failed funds keep their previous published files and index entries, so a filtered run never shrinks the feed. A bounded batch (`MAX_FETCHES=N`) counts only funds that pass the filters: it keeps taking funds in cursor order, wrapping around, until N of them were updated, and does not advance its cursor if the batch has failures. A successful full pass removes the cursor. A `TICKERS` run never reads, moves or deletes the cursor.
 
+The data commit of the workflow (and of `investments/scripts/update-data.sh`) is the shared `scripts/data-commit.ts`: a run whose values did not change commits nothing (our own `generatedAt`-like stamps are ignored, issuer dates such as `asOf` are data), every data commit is `chore(data): update data`, and 10 or more data commits in a row at the tip of `main` become one commit (`--force-with-lease`, the files stay the same and no other commit is rewritten; repository variable `SQUASH_AFTER`, `0` = never).
+
+The data schedule of the workflow: it starts every workday at 9:31 and 20:01 New York time, minutes computed for this repo from measured run times so that the data apps sharing a source start one after another instead of all at once. `scripts/slot-guard.ts` lets one successful run serve a slot (morning 9:30 to 19:59, evening 20:00 to 9:29): a late or second automatic start (the schedule, or a dispatch with `advanced` `{"starter":"..."}`) ends green in seconds, a manual run always runs.
+
 ### Examples
 
 ```bash
