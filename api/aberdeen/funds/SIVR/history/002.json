@@ -2,7 +2,7 @@
  "ticker": "SIVR",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4369,
+ "totalRows": 4370,
  "headers": [
   "Date",
   "Close",
