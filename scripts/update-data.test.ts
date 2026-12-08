@@ -536,6 +536,10 @@ ok(/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$/.test(a.generatedAt) && a.catal
 const ranges = await readJ('api/aberdeen/ranges.json');
 ok(JSON.stringify([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]) === JSON.stringify([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AGEM', 'BCD', 'SGOL']]), 'ranges.json shape');
 ok(JSON.stringify(ranges.ranges.AGEM) === JSON.stringify({ asOf: '2026-09-25', close: 44.985, since: '2024-01-02', low: [44.95, 44.83, 44.525, 44.065, 43.16, 41.335, null, null, null], high: [44.985, 44.985, 44.985, 44.985, 44.985, 44.985, null, null, null] }), 'AGEM price ranges ' + JSON.stringify(ranges.ranges.AGEM));
+const candles = await readJ('api/aberdeen/candles.json');
+ok(JSON.stringify([candles.timeframes, candles.counts, Object.keys(candles.candles)]) === JSON.stringify([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['AGEM', 'BCD', 'SGOL']]), 'candles.json shape');
+// one close a calendar day: every candle's low is its first bar and its high and close its last (rising closes), W starts on Mondays, ath is the close of 07-31 and 08-31
+ok(JSON.stringify(candles.candles.AGEM) === JSON.stringify({ asOf: '2026-09-25', close: 44.985, since: '2024-01-02', D: [['2026-09-23', 44.975, 44.975, 44.975], ['2026-09-24', 44.98, 44.98, 44.98], ['2026-09-25', 44.985, 44.985, 44.985]], W: [['2026-09-07', 44.895, 44.925, 44.925], ['2026-09-14', 44.93, 44.96, 44.96], ['2026-09-21', 44.965, 44.985, 44.985]], M: [['2026-07-01', 44.555, 44.705, 44.705], ['2026-08-01', 44.71, 44.86, 44.86], ['2026-09-01', 44.865, 44.985, 44.985]], Q: [['2026-01-01', 43.65, 44.095, 44.095], ['2026-04-01', 44.1, 44.55, 44.55], ['2026-07-01', 44.555, 44.985, 44.985]], Y: [['2024-01-01', 40, 41.82, 41.82], ['2025-01-01', 41.825, 43.645, 43.645], ['2026-01-01', 43.65, 44.985, 44.985]], ath: [[44.705, '2026-07-31'], [44.86, '2026-08-31']] }), 'AGEM candles ' + JSON.stringify(candles.candles.AGEM));
 const text = await snap();
 await Bun.sleep(1100);
 ok(await run() === 0, 'run 2');
@@ -601,11 +605,13 @@ ok(!(await Bun.file('api/aberdeen/update-state.json').exists()), 'full run did n
 const before = await snap('/AGEM/');
 const beforeRow = JSON.stringify(await row('AGEM'));
 const ranges = await Bun.file('api/aberdeen/ranges.json').text();
+const candlesBefore = await Bun.file('api/aberdeen/candles.json').text();
 S.navAdd = 1; S.fail = (u) => u.includes('/chart/AGEM');
 const out = await run();
 ok(out === 0, 'exit ' + out);
 ok(before === await snap('/AGEM/'), 'AGEM files changed although Yahoo failed');
 ok(ranges === await Bun.file('api/aberdeen/ranges.json').text(), 'ranges.json changed although the AGEM chart failed and the other charts are the same');
+ok(candlesBefore === await Bun.file('api/aberdeen/candles.json').text(), 'candles.json changed although the AGEM chart failed and the other charts are the same');
 ok(beforeRow === JSON.stringify(await row('AGEM')), 'AGEM row changed');
 ok((await meta('BCD')).nav.value === 39.9448, 'BCD still updated');`);
   });
