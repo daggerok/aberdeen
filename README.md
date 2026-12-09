@@ -135,7 +135,7 @@ Precedence: `scripts/update-data.config.json` defaults < Actions `advanced` JSON
 
 Actions exposes 24 individual inputs plus `advanced`, respecting GitHub's 25-input limit. `SEC_UA`, `VERBOSE`, `USE_SYSTEM_CA`, `STORE_RAW_DOWNLOADS` and `SKIP_ABERDEEN` are available through `advanced` and the config file. Unknown keys, invalid ranges, non-scalar values and newline injection are rejected before any request. No credentials belong in the config file.
 
-`SEC_UA` can be supplied by the protected repository Actions variable `SEC_UA`; when nonblank it wins over every other layer and is never printed or exposed as an input. The config default is the owner's feed User-Agent.
+`SEC_UA` can be supplied by the repository secret `SEC_UA`; when nonblank it wins over every other layer and is never printed or exposed as an input. Its default is the line of `~/.config/daggerok/sec-ua`, never a repo file.
 
 Blank individual inputs mean **inherit**, not clear. To clear a file's ticker restriction in Actions, use `{"TICKERS":""}` in `advanced`.
 
@@ -154,7 +154,7 @@ Blank individual inputs mean **inherit**, not clear. To clear a file's ticker re
 | `MAX_RETRIES` | `2` | Retries after the first request; at least 1. |
 | `HISTORY_RANGE` | `max` | Yahoo daily history range: max or Ny (e.g. 5y). Ny sends an explicit `period1` N years back, so the request really shrinks; a window keeps the older published history (rescaled by the overlapping days), and a window that does not join it keeps the fund as published. |
 | `STORE_RAW_DOWNLOADS` | `false` | Save source JSON under api/aberdeen/raw. |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | SEC User-Agent (redacted in config logs); the protected `SEC_UA` variable or env overrides it. |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `SKIP_YAHOO` | `false` | Skip Yahoo history and dividends; retain published data. |
 | `SKIP_ABERDEEN` | `false` | Use published catalog/details; only fallback providers are called. |
 | `EDGAR_FALLBACK` | `true` | Enable SEC N-PORT holdings fallback; never use an unrelated series. |
@@ -197,7 +197,7 @@ Manual Actions `advanced` example (leave individual inputs blank to inherit):
 {"CONCURRENCY":2,"TICKERS":"AGEM BCD SGOL","VERBOSE":true,"STORE_RAW_DOWNLOADS":false}
 ```
 
-Override `SEC_UA` (environment or the protected Actions variable) to use a different identifying contact for SEC requests. A User-Agent change does not guarantee that an execution environment's HTTP 403 will disappear.
+Override `SEC_UA` (your shell, or the repository secret in the workflow) to use a different identifying contact for SEC requests. A User-Agent change does not guarantee that an execution environment's HTTP 403 will disappear.
 
 ## TypeScript and verification
 
