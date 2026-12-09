@@ -73,15 +73,15 @@
  },
  "returns": {
   "monthEnd": {
-   "asOfDate": "Sep 30 2026",
-   "ytd": 1.69,
-   "yr1": 1.74,
-   "yr3": 4.55,
-   "yr5": 0.75,
-   "yr10": 1.61,
+   "asOfDate": "Nov 30 2026",
+   "ytd": 2.44,
+   "yr1": 2.76,
+   "yr3": 3.39,
+   "yr5": 0.8,
+   "yr10": 2.02,
    "sinceInception": 4.31,
-   "mo1": -0.19,
-   "qtd": 0.35
+   "mo1": 0.23,
+   "qtd": 0.7
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -94,7 +94,7 @@
    "mo1": -0.19
   },
   "derivedFrom": "official abrdn NAV performance where published; missing metrics derived from Yahoo adjusted closes at the same reporting date",
-  "performanceAsOf": "2026-09-30"
+  "performanceAsOf": "2026-11-30"
  },
  "distributions": {
   "frequency": "Monthly",
@@ -174,8 +174,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 284,
-  "asOf": "Dec 07 2026",
+  "totalRows": 285,
+  "asOf": "Dec 08 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

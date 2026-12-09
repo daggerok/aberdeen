@@ -2,7 +2,7 @@
  "ticker": "SIVR",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4370,
+ "totalRows": 4371,
  "headers": [
   "Date",
   "Close",
@@ -2228,7 +2228,13 @@
    "Date": "Dec 07 2026",
    "Close": "43.02",
    "Adj Close": "43.02",
-   "Volume": "1209600"
+   "Volume": "1220900"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "42.869999",
+   "Adj Close": "42.87",
+   "Volume": "854980"
   }
  ]
 }

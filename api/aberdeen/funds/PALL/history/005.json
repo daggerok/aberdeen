@@ -2,7 +2,7 @@
  "ticker": "PALL",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4254,
+ "totalRows": 4255,
  "headers": [
   "Date",
   "Close",
@@ -1533,6 +1533,12 @@
    "Close": "17.32",
    "Adj Close": "17.32",
    "Volume": "638200"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "17.049999",
+   "Adj Close": "17.05",
+   "Volume": "583219"
   }
  ]
 }
