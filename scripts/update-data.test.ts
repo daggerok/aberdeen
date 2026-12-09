@@ -195,7 +195,7 @@ describe('controls', () => {
     const config = readConfig(c);
     expect([config.tickers, config.maxFetches, config.concurrency, config.maxRetries]).toEqual([[], 0, 2, 2]);
     expect([file.HISTORY_RANGE, file.EDGAR_FALLBACK, file.USE_SYSTEM_CA]).toEqual(['max', 'true', 'auto']);
-    expect(file.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(file.SEC_UA).toBe('');
     expect(readConfig({ REQUEST_SLEEP: '0' }).requestSleep).toBe(0);
     expect(readConfig({}).requestSleep).toBe(1);
   });
