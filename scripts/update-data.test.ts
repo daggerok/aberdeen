@@ -790,15 +790,32 @@ ok((await meta('AGEM')).history.totalRows === rows, 'history shrank');
 ok((await oldest())['Adj Close'] === '39.2' && (await oldest()).Close === '40', 'older rows not re-based ' + JSON.stringify(await oldest()));
 const rebased = await snap();
 S.closeAdd = 1;
-ok(await run({ HISTORY_RANGE: '1y' }) === 1, 'a window whose closes do not match is a failed chart: every fund kept');
+ok(await run({ HISTORY_RANGE: '1y' }) === 0, 'a window whose closes do not match keeps the published history and is no longer a failed chart');
 ok(rebased === await snap(), 'a window that does not join changed files');
 // a truncated default-range (max) answer never shrinks the history either: one that joins keeps every row, one that does not join keeps the fund
 S.closeAdd = 0;
 ok(await run() === 0, 'truncated max run');
 ok(rebased === await snap() && (await meta('AGEM')).history.totalRows === rows, 'a truncated max answer shrank the history');
 S.closeAdd = 1;
-ok(await run() === 1, 'a truncated max answer that does not join is a failed chart');
+ok(await run() === 0, 'a truncated max answer that does not join keeps the published history and is no longer a failed chart');
 ok(rebased === await snap(), 'a truncated max answer that does not join changed files');`);
+  });
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const r = await passes(`ok(await run({ TICKERS: 'AGEM' }) === 0, 'run 1');
+const history = () => Bun.file('api/aberdeen/funds/AGEM/history/001.json').text();
+const published = await history(), before = await Bun.file('api/aberdeen/funds/AGEM/meta.json').text();
+// Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer NAV changes
+S.chartFrom = S.chartTo = '2026-10-08';
+S.navAdd = 1;
+S.chartUrls.length = 0;
+ok(await run({ TICKERS: 'AGEM' }) === 0, 'run 2 exit');
+ok(await history() === published, 'the history changed');
+ok(await Bun.file('api/aberdeen/funds/AGEM/meta.json').text() !== before, 'the issuer data was not updated');
+const from = Date.parse('2026-09-15T00:00:00Z') / 1000; // last published day Sep 25 minus 10 days
+ok(S.chartUrls.some(u => u.includes('/chart/AGEM?') && u.includes('period1=' + from + '&')), 'no retry request: ' + S.chartUrls.join(' '));`);
+    const lines = r.stderr.split('\n').filter((line) => line.startsWith('[ chart    ] AGEM:'));
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toContain('kept the published history');
   });
   test('a relaxed guard still keeps numeric published weights from an all-blank sheet (Q24)', async () => {
     await passes(`ok(await run() === 0, 'run 1');
