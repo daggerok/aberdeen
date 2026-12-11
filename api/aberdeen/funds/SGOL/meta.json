@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-physical-gold-shares-etf-us00326a1043",
-  "nav": 36.07535,
-  "navDate": "2026-12-09"
+  "nav": 35.61703,
+  "navDate": "2026-12-10"
  },
  "legalStructure": "1933 Act",
  "identifiers": {
@@ -43,23 +43,23 @@
   "net": 0.17
  },
  "nav": {
-  "display": "$36.08",
-  "value": 36.07535,
-  "asOfDate": "Dec 09 2026"
+  "display": "$35.62",
+  "value": 35.61703,
+  "asOfDate": "Dec 10 2026"
  },
  "marketPrice": {
-  "display": "$35.80",
-  "value": 35.8,
-  "asOfDate": "Dec 08 2026"
+  "display": "$36.62",
+  "value": 36.62,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$6,443.06 M",
-  "value": 6443056829.5,
-  "asOfDate": "Dec 09 2026",
+  "display": "$6,361.20 M",
+  "value": 6361201680.49,
+  "asOfDate": "Dec 10 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -73,15 +73,15 @@
  },
  "returns": {
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
-   "ytd": -10.05,
-   "yr1": -2.62,
-   "yr3": 24.93,
-   "yr5": 17.01,
-   "yr10": 11.65,
-   "sinceInception": 7.96,
-   "mo1": -6.31,
-   "qtd": -7.02
+   "asOfDate": "Nov 30 2026",
+   "ytd": -16.02,
+   "yr1": -12.98,
+   "yr3": 21.32,
+   "yr5": 14.96,
+   "yr10": 11.74,
+   "sinceInception": 7.49,
+   "mo1": -6.66,
+   "qtd": -13.19
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -94,7 +94,7 @@
    "mo1": -8.48
   },
   "derivedFrom": "official abrdn NAV performance where published; missing metrics derived from Yahoo adjusted closes at the same reporting date",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributions": {
   "frequency": "—",
@@ -123,8 +123,8 @@
    "history/005.json"
   ],
   "pageSize": 1000,
-  "totalRows": 4340,
-  "asOf": "Dec 09 2026",
+  "totalRows": 4341,
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

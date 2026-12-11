@@ -2,7 +2,7 @@
  "ticker": "BCI",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2437,
+ "totalRows": 2438,
  "headers": [
   "Date",
   "Close",
@@ -2631,6 +2631,12 @@
    "Close": "23.620001",
    "Adj Close": "23.62",
    "Volume": "1884700"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "23.389999",
+   "Adj Close": "23.39",
+   "Volume": "5346800"
   }
  ]
 }

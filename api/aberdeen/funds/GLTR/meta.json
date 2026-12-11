@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-physical-precious-metals-basket-shares-etf-us0032631006",
-  "nav": 158.41359,
-  "navDate": "2026-12-09"
+  "nav": 157.36042,
+  "navDate": "2026-12-10"
  },
  "legalStructure": "1933 Act",
  "identifiers": {
@@ -43,23 +43,23 @@
   "net": 0.6
  },
  "nav": {
-  "display": "$158.41",
-  "value": 158.41359,
-  "asOfDate": "Dec 09 2026"
+  "display": "$157.36",
+  "value": 157.36042,
+  "asOfDate": "Dec 10 2026"
  },
  "marketPrice": {
-  "display": "$157.48",
-  "value": 157.48,
-  "asOfDate": "Dec 08 2026"
+  "display": "$162.09",
+  "value": 162.09,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$2,122.74 M",
-  "value": 2122742097.32,
-  "asOfDate": "Dec 09 2026",
+  "display": "$2,116.50 M",
+  "value": 2116497639.73,
+  "asOfDate": "Dec 10 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -73,15 +73,15 @@
  },
  "returns": {
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
-   "ytd": -19.37,
-   "yr1": -3.37,
-   "yr3": 23.49,
-   "yr5": 13.37,
-   "yr10": 10.26,
-   "sinceInception": 4.96,
-   "mo1": -10.82,
-   "qtd": -11.57
+   "asOfDate": "Nov 30 2026",
+   "ytd": -26.4,
+   "yr1": -16.45,
+   "yr3": 18.85,
+   "yr5": 11.77,
+   "yr10": 9.85,
+   "sinceInception": 4.35,
+   "mo1": -8.59,
+   "qtd": -19.28
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -94,7 +94,7 @@
    "mo1": -10.5
   },
   "derivedFrom": "official abrdn NAV performance where published; missing metrics derived from Yahoo adjusted closes at the same reporting date",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributions": {
   "frequency": "—",
@@ -123,8 +123,8 @@
    "history/005.json"
   ],
   "pageSize": 1000,
-  "totalRows": 4057,
-  "asOf": "Dec 09 2026",
+  "totalRows": 4058,
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

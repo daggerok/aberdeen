@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-bloomberg-all-commodity-longer-dated-strategy-k-1-free-etf-us0032612030",
-  "nav": 35.2088,
-  "navDate": "2026-12-09"
+  "nav": 35.0271,
+  "navDate": "2026-12-10"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,28 +43,28 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$35.21",
-  "value": 35.2088,
-  "asOfDate": "Dec 09 2026"
+  "display": "$35.03",
+  "value": 35.0271,
+  "asOfDate": "Dec 10 2026"
  },
  "marketPrice": {
-  "display": "$35.31",
-  "value": 35.31,
-  "asOfDate": "Dec 09 2026"
+  "display": "$34.88",
+  "value": 34.88,
+  "asOfDate": "Dec 10 2026"
  },
  "premiumDiscount": {
-  "display": "0.29%",
-  "value": 0.29
+  "display": "-0.42%",
+  "value": -0.42
  },
  "aum": {
-  "display": "$390.82 M",
-  "value": 390818003.78,
-  "asOfDate": "Dec 09 2026",
+  "display": "$388.80 M",
+  "value": 388801172.33,
+  "asOfDate": "Dec 10 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 15.09,
-  "dividendYieldText": "15.09%",
+  "dividendYield": 15.28,
+  "dividendYieldText": "15.28%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": null,
   "secYieldText": "—",
@@ -73,15 +73,15 @@
  },
  "returns": {
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
-   "ytd": 23.55,
-   "yr1": 27.57,
-   "yr3": 13.49,
-   "yr5": 10.5,
+   "asOfDate": "Nov 30 2026",
+   "ytd": 12.98,
+   "yr1": 13.88,
+   "yr3": 10.66,
+   "yr5": 9.7,
    "yr10": null,
-   "sinceInception": 9.18,
-   "mo1": -0.14,
-   "qtd": -0.62
+   "sinceInception": 8.09,
+   "mo1": -8.6,
+   "qtd": -9.12
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -94,7 +94,7 @@
    "mo1": -0.29
   },
   "derivedFrom": "official abrdn NAV performance where published; missing metrics derived from Yahoo adjusted closes at the same reporting date",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributions": {
   "frequency": "Annually",
@@ -148,8 +148,8 @@
   ],
   "pageSize": 250,
   "totalRows": 35,
-  "asOfDate": "2026-12-09",
-  "asOf": "Dec 09 2026",
+  "asOfDate": "2026-12-10",
+  "asOf": "Dec 10 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -160,8 +160,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2437,
-  "asOf": "Dec 09 2026",
+  "totalRows": 2438,
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
