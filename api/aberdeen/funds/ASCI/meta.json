@@ -22,8 +22,8 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-international-small-cap-active-etf-us0030222667",
-  "nav": 34.4984,
-  "navDate": "2026-12-10"
+  "nav": 34.0123,
+  "navDate": "2026-12-11"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,23 +43,23 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$34.50",
-  "value": 34.4984,
-  "asOfDate": "Dec 10 2026"
+  "display": "$34.01",
+  "value": 34.0123,
+  "asOfDate": "Dec 11 2026"
  },
  "marketPrice": {
-  "display": "$34.05",
-  "value": 34.05,
-  "asOfDate": "Dec 10 2026"
+  "display": "$34.10",
+  "value": 34.102,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
-  "display": "-1.30%",
-  "value": -1.3
+  "display": "0.26%",
+  "value": 0.26
  },
  "aum": {
-  "display": "$64.10 M",
-  "value": 64101275.43,
-  "asOfDate": "Dec 10 2026",
+  "display": "$63.20 M",
+  "value": 63198126.33,
+  "asOfDate": "Dec 11 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
