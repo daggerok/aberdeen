@@ -673,7 +673,7 @@ try {
 } finally {
   M.CLOSED_FUNDS.splice(M.CLOSED_FUNDS.indexOf(entry), 1);
 }`);
-    expect(r.stdout).toContain('[ closed   ] AGEM: closed by the issuer, published data kept');
+    expect(r.stdout).toContain('[ closed    ] AGEM: closed by the issuer, published data kept');
     expect(r.stdout).not.toMatch(/ AGEM +failed/);
   });
   test('every fund kept because its source failed gives exit 1 and no change; an outage never rewrites files', async () => {
@@ -813,7 +813,7 @@ ok(await history() === published, 'the history changed');
 ok(await Bun.file('api/aberdeen/funds/AGEM/meta.json').text() !== before, 'the issuer data was not updated');
 const from = Date.parse('2026-09-15T00:00:00Z') / 1000; // last published day Sep 25 minus 10 days
 ok(S.chartUrls.some(u => u.includes('/chart/AGEM?') && u.includes('period1=' + from + '&')), 'no retry request: ' + S.chartUrls.join(' '));`);
-    const lines = r.stderr.split('\n').filter((line) => line.startsWith('[ chart    ] AGEM:'));
+    const lines = r.stderr.split('\n').filter((line) => line.startsWith('[ chart     ] AGEM:'));
     expect(lines).toHaveLength(1);
     expect(lines[0]).toContain('kept the published history');
   });
@@ -881,7 +881,7 @@ const before = await snap();
 S.navAdd = 1; M.setRunDeadlineMs(-1);
 ok(await run() === 0, 'deadline run');
 ok(before === await snap(), 'a fund was taken after the deadline');`);
-    expect(r.stdout).toContain('[ deadline ]');
+    expect(r.stdout).toContain('[ deadline  ]');
   });
   test('pages are rewritten before meta.json and stale pages are removed after it (sorted listing, no tmp files)', async () => {
     await passes(`const fs = await import('node:fs');
