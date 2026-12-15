@@ -115,7 +115,6 @@ function outputMoney(value: any): string {
   return `$${number.toFixed(2)}`;
 }
 function outputFundLine(index: number, total: number, ticker: string, status: string, data: any = {}, reason?: unknown): string {
-  const width = Math.max(2, String(total).length);
   const metrics = data.metrics ?? {};
   // Presentation only. Keep valid zero/false values; omit unavailable fields.
   // outputMoney returns the string 'null' for an unavailable monetary value.
@@ -137,7 +136,7 @@ function outputFundLine(index: number, total: number, ticker: string, status: st
     field('sec', outputScalar(data.secYield ?? data.yields?.secYield ?? metrics.secYield)),
     field('wp', data.workplaceRaw),
   ].filter(part => part !== '').join(' ');
-  return `[ ${`${String(index).padStart(width)}/${total}`.padEnd(9)} ] ${outputClean(ticker).padEnd(6)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
+  return `[ ${String(index).padStart(4)}/${String(total).padEnd(4)} ] ${outputClean(ticker).padEnd(6)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
 }
 function outputCreateReporter(root: URL | string, total: number) {
   let completed = 0;
