@@ -10,6 +10,7 @@ import {
   buildMetrics, yieldBasisCode, withYieldBasis, priceReturns, annualizedToTotal, trailingYield, OFFICIAL_RETURNS_BASIS, YAHOO_RETURNS_BASIS, samePublishedContent,
   fetchWithRetry, fetchTextWithRetry, runWorkers, setRequestSleep, setFetchTimeoutMs, chartUrl, isCertError, installSystemCa, holdingsGuard,
   holdingsWeightCount, CLOSED_FUNDS, closedFund,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 const root = (path: string) => new URL(`../${path}`, import.meta.url);
@@ -221,6 +222,7 @@ describe('controls', () => {
     expect(() => resolveControls({}, {}, {}, { ABERDEEN_LIMIT: 'x' })).toThrow();
     expect(readConfig({ TICKERS: 'BCD', ABERDEEN_TICKERS: 'AGEM SGOL' }).tickers).toEqual(['AGEM', 'SGOL']);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {

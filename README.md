@@ -180,6 +180,7 @@ The data schedule of the workflow: it starts every workday at 8:11, 12:15, 16:25
 ### Examples
 
 ```bash
+./scripts/update-data.ts -l 3   # for tests: 3 funds, same as MAX_FETCHES=3
 # Entire catalog, using committed defaults
 bun scripts/update-data.ts
 
