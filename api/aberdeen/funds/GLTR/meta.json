@@ -43,9 +43,9 @@
   "net": 0.6
  },
  "nav": {
-  "display": "$154.63",
-  "value": 154.62562,
-  "asOfDate": "Dec 11 2026"
+  "display": "$152.50",
+  "value": 152.50347,
+  "asOfDate": "Dec 14 2026"
  },
  "marketPrice": {
   "display": "$154.36",
@@ -53,13 +53,13 @@
   "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
-  "display": "-0.17%",
-  "value": -0.17
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$2,079.71 M",
-  "value": 2079714583.79,
-  "asOfDate": "Dec 11 2026",
+  "display": "$2,051.17 M",
+  "value": 2051171715.4,
+  "asOfDate": "Dec 14 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
