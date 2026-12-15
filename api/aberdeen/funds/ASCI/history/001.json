@@ -2,7 +2,7 @@
  "ticker": "ASCI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 290,
+ "totalRows": 291,
  "headers": [
   "Date",
   "Close",
@@ -1749,6 +1749,12 @@
    "Close": "33.821999",
    "Adj Close": "33.82",
    "Volume": "1800"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "33.632198",
+   "Adj Close": "33.63",
+   "Volume": "1603"
   }
  ]
 }
