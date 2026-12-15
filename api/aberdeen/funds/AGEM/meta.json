@@ -43,8 +43,8 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$0.00",
-  "value": 0,
+  "display": "$42.47",
+  "value": 42.4706,
   "asOfDate": "Dec 14 2026"
  },
  "marketPrice": {
@@ -53,8 +53,8 @@
   "asOfDate": "Dec 14 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null
+  "display": "-0.82%",
+  "value": -0.82
  },
  "aum": {
   "display": "$316.83 M",
@@ -139,9 +139,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 102,
-  "asOfDate": "2026-12-14",
-  "asOf": "Dec 14 2026",
+  "totalRows": 101,
+  "asOfDate": "2026-12-15",
+  "asOf": "Dec 15 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
