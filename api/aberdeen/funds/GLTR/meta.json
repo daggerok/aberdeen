@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-physical-precious-metals-basket-shares-etf-us0032631006",
-  "nav": 152.75693,
-  "navDate": "2026-12-15"
+  "nav": 150.42249,
+  "navDate": "2026-12-16"
  },
  "legalStructure": "1933 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.6
  },
  "nav": {
-  "display": "$152.76",
-  "value": 152.75693,
-  "asOfDate": "Dec 15 2026"
+  "display": "$150.42",
+  "value": 150.42249,
+  "asOfDate": "Dec 16 2026"
  },
  "marketPrice": {
   "display": "$153.08",
@@ -53,13 +53,13 @@
   "asOfDate": "Dec 15 2026"
  },
  "premiumDiscount": {
-  "display": "0.21%",
-  "value": 0.21
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$2,054.58 M",
-  "value": 2054580711.08,
-  "asOfDate": "Dec 15 2026",
+  "display": "$2,023.18 M",
+  "value": 2023182466.12,
+  "asOfDate": "Dec 16 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
