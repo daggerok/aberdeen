@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-bloomberg-all-commodity-strategy-k-1-free-etf-us0032611040",
-  "nav": 22.7205,
-  "navDate": "2026-12-16"
+  "nav": 23.257,
+  "navDate": "2026-12-17"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.26
  },
  "nav": {
-  "display": "$22.72",
-  "value": 22.7205,
-  "asOfDate": "Dec 16 2026"
+  "display": "$23.26",
+  "value": 23.257,
+  "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
   "display": "$22.80",
@@ -53,13 +53,13 @@
   "asOfDate": "Dec 16 2026"
  },
  "premiumDiscount": {
-  "display": "0.35%",
-  "value": 0.35
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$3,171.78 M",
-  "value": 3171779202.08,
-  "asOfDate": "Dec 16 2026",
+  "display": "$3,260.63 M",
+  "value": 3260630067.94,
+  "asOfDate": "Dec 17 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {

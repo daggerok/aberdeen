@@ -22,8 +22,8 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-emerging-markets-dividend-active-etf-us00384x3017",
-  "nav": 41.6108,
-  "navDate": "2026-12-16"
+  "nav": 42.382,
+  "navDate": "2026-12-17"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$41.61",
-  "value": 41.6108,
-  "asOfDate": "Dec 16 2026"
+  "display": "$42.38",
+  "value": 42.382,
+  "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
   "display": "$42.10",
@@ -53,13 +53,13 @@
   "asOfDate": "Dec 16 2026"
  },
  "premiumDiscount": {
-  "display": "1.18%",
-  "value": 1.18
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$310.41 M",
-  "value": 310411198.35,
-  "asOfDate": "Dec 16 2026",
+  "display": "$316.16 M",
+  "value": 316164242.03,
+  "asOfDate": "Dec 17 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
