@@ -1574,13 +1574,13 @@
    "Date": "Dec 16 2026",
    "Close": "15.96",
    "Adj Close": "15.96",
-   "Volume": "757300"
+   "Volume": "770000"
   },
   {
    "Date": "Dec 17 2026",
-   "Close": "16.796",
-   "Adj Close": "16.8",
-   "Volume": "860370"
+   "Close": "16.709999",
+   "Adj Close": "16.71",
+   "Volume": "1154875"
   }
  ]
 }

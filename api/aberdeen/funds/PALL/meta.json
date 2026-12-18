@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-physical-palladium-shares-etf-us0032621023",
-  "nav": 15.91858,
-  "navDate": "2026-12-16"
+  "nav": 16.64529,
+  "navDate": "2026-12-17"
  },
  "legalStructure": "1933 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.6
  },
  "nav": {
-  "display": "$15.92",
-  "value": 15.91858,
-  "asOfDate": "Dec 16 2026"
+  "display": "$16.65",
+  "value": 16.64529,
+  "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
   "display": "$15.96",
@@ -53,13 +53,13 @@
   "asOfDate": "Dec 16 2026"
  },
  "premiumDiscount": {
-  "display": "0.26%",
-  "value": 0.26
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$467.41 M",
-  "value": 467409437.34,
-  "asOfDate": "Dec 16 2026",
+  "display": "$488.75 M",
+  "value": 488747302.58,
+  "asOfDate": "Dec 17 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
