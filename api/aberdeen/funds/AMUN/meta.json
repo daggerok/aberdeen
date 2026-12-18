@@ -48,13 +48,13 @@
   "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$25.98",
-  "value": 25.985,
-  "asOfDate": "Dec 16 2026"
+  "display": "$26.01",
+  "value": 26.006,
+  "asOfDate": "Dec 17 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null
+  "display": "0.06%",
+  "value": 0.06
  },
  "aum": {
   "display": "$73.19 M",
@@ -168,8 +168,8 @@
   ],
   "pageSize": 250,
   "totalRows": 78,
-  "asOfDate": "2026-12-17",
-  "asOf": "Dec 17 2026",
+  "asOfDate": "2026-12-18",
+  "asOf": "Dec 18 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -178,8 +178,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 292,
-  "asOf": "Dec 17 2026",
+  "totalRows": 293,
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

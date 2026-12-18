@@ -2,7 +2,7 @@
  "ticker": "BCD",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 2443,
+ "totalRows": 2444,
  "headers": [
   "Date",
   "Close",

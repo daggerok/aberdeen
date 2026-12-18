@@ -48,13 +48,13 @@
   "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$11.66",
-  "value": 11.66,
-  "asOfDate": "Dec 16 2026"
+  "display": "$12.03",
+  "value": 12.03,
+  "asOfDate": "Dec 17 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null
+  "display": "0.60%",
+  "value": 0.6
  },
  "aum": {
   "display": "$1,494.80 M",
@@ -123,8 +123,8 @@
    "history/005.json"
   ],
   "pageSize": 1000,
-  "totalRows": 4262,
-  "asOf": "Dec 17 2026",
+  "totalRows": 4263,
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
