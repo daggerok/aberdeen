@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-physical-gold-shares-etf-us00326a1043",
-  "nav": 34.83566,
-  "navDate": "2026-12-17"
+  "nav": 34.52342,
+  "navDate": "2026-12-18"
  },
  "legalStructure": "1933 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.17
  },
  "nav": {
-  "display": "$34.84",
-  "value": 34.83566,
-  "asOfDate": "Dec 17 2026"
+  "display": "$34.52",
+  "value": 34.52342,
+  "asOfDate": "Dec 18 2026"
  },
  "marketPrice": {
   "display": "$35.25",
@@ -53,8 +53,8 @@
   "asOfDate": "Dec 17 2026"
  },
  "premiumDiscount": {
-  "display": "1.19%",
-  "value": 1.19
+  "display": "—",
+  "value": null
  },
  "aum": {
   "display": "$6,221.65 M",

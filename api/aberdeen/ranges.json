@@ -1,13 +1,13 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-19T00:44:48Z",
+"generatedAt": "2026-12-19T09:06:49Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
 "counts": {"symbols":11},
 "ranges": {
 "AFSC": {"asOf":"2026-12-18","close":35.41,"since":"2025-02-18","low":[34.155,34.155,34.155,34.155,29.768,null,null,null,null],"high":[35.41,36.217,37.403,40.059,40.059,null,null,null,null]},
-"AGEM": {"asOf":"2026-12-18","close":42.7549,"since":"2025-02-19","low":[41.33,39.732,39.732,39.732,37.83,null,null,null,null],"high":[43.366,44.78,50.637,51.39,51.39,null,null,null,null]},
+"AGEM": {"asOf":"2026-12-18","close":42.755,"since":"2025-02-19","low":[41.33,39.732,39.732,39.732,37.83,null,null,null,null],"high":[43.366,44.78,50.637,51.39,51.39,null,null,null,null]},
 "AMUN": {"asOf":"2026-12-18","close":26,"since":"2025-10-21","low":[25.985,25.97,25.895,25.895,25.895,null,null,null,null],"high":[26.006,26.05,26.06,26.11,26.155,null,null,null,null]},
 "ASCI": {"asOf":"2026-12-18","close":34.06,"since":"2025-10-20","low":[33.632,32.491,32.491,32.491,32.186,null,null,null,null],"high":[34.58,35.058,37.318,37.359,38.125,null,null,null,null]},
 "BCD": {"asOf":"2026-12-18","close":34.67,"since":"2017-03-31","low":[33.92,33.92,33.92,33.77,30.96,30.575,29.71,29.71,null],"high":[34.67,35.73,39.55,39.55,39.55,39.55,39.55,42.25,null]},
