@@ -2,7 +2,7 @@
  "ticker": "AFSC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 460,
+ "totalRows": 463,
  "headers": [
   "Date",
   "Close",
@@ -2766,9 +2766,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "34.155201",
+   "Close": "34.154999",
    "Adj Close": "34.16",
-   "Volume": "1462"
+   "Volume": "1500"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "34.464001",
+   "Adj Close": "34.46",
+   "Volume": "300"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "35.053001",
+   "Adj Close": "35.05",
+   "Volume": "700"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "35.41",
+   "Adj Close": "35.41",
+   "Volume": "400"
   }
  ]
 }

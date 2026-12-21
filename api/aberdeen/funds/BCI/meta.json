@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-bloomberg-all-commodity-strategy-k-1-free-etf-us0032611040",
-  "nav": 22.6881,
-  "navDate": "2026-12-15"
+  "nav": 23.2448,
+  "navDate": "2026-12-18"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,28 +43,28 @@
   "net": 0.26
  },
  "nav": {
-  "display": "$22.69",
-  "value": 22.6881,
-  "asOfDate": "Dec 15 2026"
+  "display": "$23.24",
+  "value": 23.2448,
+  "asOfDate": "Dec 18 2026"
  },
  "marketPrice": {
-  "display": "$22.70",
-  "value": 22.7,
-  "asOfDate": "Dec 15 2026"
+  "display": "$23.31",
+  "value": 23.31,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
-  "display": "0.05%",
-  "value": 0.05
+  "display": "0.28%",
+  "value": 0.28
  },
  "aum": {
-  "display": "$3,152.51 M",
-  "value": 3152512840.07,
-  "asOfDate": "Dec 15 2026",
+  "display": "$3,265.90 M",
+  "value": 3265898617.82,
+  "asOfDate": "Dec 18 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 14.19,
-  "dividendYieldText": "14.19%",
+  "dividendYield": 13.81,
+  "dividendYieldText": "13.81%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": null,
   "secYieldText": "—",
@@ -148,8 +148,8 @@
   ],
   "pageSize": 250,
   "totalRows": 31,
-  "asOfDate": "2026-12-15",
-  "asOf": "Dec 15 2026",
+  "asOfDate": "2026-12-18",
+  "asOf": "Dec 18 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -160,8 +160,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2441,
-  "asOf": "Dec 15 2026",
+  "totalRows": 2444,
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

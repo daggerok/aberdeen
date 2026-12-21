@@ -22,8 +22,8 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-international-small-cap-active-etf-us0030222667",
-  "nav": 33.8871,
-  "navDate": "2026-12-15"
+  "nav": 33.9748,
+  "navDate": "2026-12-18"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,28 +43,28 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$33.89",
-  "value": 33.8871,
-  "asOfDate": "Dec 15 2026"
+  "display": "$33.97",
+  "value": 33.9748,
+  "asOfDate": "Dec 18 2026"
  },
  "marketPrice": {
-  "display": "$33.63",
-  "value": 33.632,
-  "asOfDate": "Dec 15 2026"
+  "display": "$34.06",
+  "value": 34.06,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
-  "display": "-0.75%",
-  "value": -0.75
+  "display": "0.25%",
+  "value": 0.25
  },
  "aum": {
-  "display": "$62.97 M",
-  "value": 62965481.23,
-  "asOfDate": "Dec 15 2026",
+  "display": "$63.13 M",
+  "value": 63128371.83,
+  "asOfDate": "Dec 18 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 0.82,
-  "dividendYieldText": "0.82%",
+  "dividendYield": 2.41,
+  "dividendYieldText": "2.41%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": null,
   "secYieldText": "—",
@@ -74,7 +74,7 @@
  "returns": {
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -1.04,
+   "ytd": -1.06,
    "yr1": -1.66,
    "yr3": 9.92,
    "yr5": -1.26,
@@ -107,6 +107,10 @@
    [
     "12/19/2025",
     "0.276"
+   ],
+   [
+    "12/18/2026",
+    "0.546"
    ]
   ]
  },
@@ -115,9 +119,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 53,
-  "asOfDate": "2026-12-15",
-  "asOf": "Dec 15 2026",
+  "totalRows": 56,
+  "asOfDate": "2026-12-18",
+  "asOf": "Dec 18 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -126,8 +130,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 291,
-  "asOf": "Dec 15 2026",
+  "totalRows": 294,
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

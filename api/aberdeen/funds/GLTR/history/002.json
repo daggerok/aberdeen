@@ -2,7 +2,7 @@
  "ticker": "GLTR",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4061,
+ "totalRows": 4064,
  "headers": [
   "Date",
   "Close",
