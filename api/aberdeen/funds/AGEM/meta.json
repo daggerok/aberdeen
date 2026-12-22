@@ -22,8 +22,8 @@
   "assetClass": "Active Equities",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-emerging-markets-dividend-active-etf-us00384x3017",
-  "nav": 42.3616,
-  "navDate": "2026-12-18"
+  "nav": 43.254,
+  "navDate": "2026-12-21"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,28 +43,28 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$42.36",
-  "value": 42.3616,
-  "asOfDate": "Dec 18 2026"
+  "display": "$43.25",
+  "value": 43.254,
+  "asOfDate": "Dec 21 2026"
  },
  "marketPrice": {
-  "display": "$42.76",
-  "value": 42.755,
-  "asOfDate": "Dec 18 2026"
+  "display": "$43.24",
+  "value": 43.236,
+  "asOfDate": "Dec 21 2026"
  },
  "premiumDiscount": {
-  "display": "0.93%",
-  "value": 0.93
+  "display": "-0.04%",
+  "value": -0.04
  },
  "aum": {
-  "display": "$316.01 M",
-  "value": 316012315.08,
-  "asOfDate": "Dec 18 2026",
+  "display": "$322.67 M",
+  "value": 322669539.96,
+  "asOfDate": "Dec 21 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 3.66,
-  "dividendYieldText": "3.66%",
+  "dividendYield": 3.22,
+  "dividendYieldText": "3.22%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": 2.36,
   "secYieldText": "2.36%",
