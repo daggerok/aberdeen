@@ -2,7 +2,7 @@
  "ticker": "BCD",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2446,
+ "totalRows": 2447,
  "headers": [
   "Date",
   "Close",
@@ -2685,6 +2685,12 @@
    "Close": "34.950001",
    "Adj Close": "34.95",
    "Volume": "28366"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "34.73",
+   "Adj Close": "34.73",
+   "Volume": "20416"
   }
  ]
 }
