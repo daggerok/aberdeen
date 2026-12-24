@@ -22,8 +22,8 @@
   "assetClass": "Fixed Income",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-ultra-short-municipal-income-active-etf-us0030222741",
-  "nav": 25.9275,
-  "navDate": "2026-12-22"
+  "nav": 25.93,
+  "navDate": "2026-12-23"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -44,27 +44,27 @@
  },
  "nav": {
   "display": "$25.93",
-  "value": 25.9275,
-  "asOfDate": "Dec 22 2026"
+  "value": 25.93,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$25.95",
-  "value": 25.95,
-  "asOfDate": "Dec 22 2026"
+  "display": "$25.97",
+  "value": 25.97,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
-  "display": "0.09%",
-  "value": 0.09
+  "display": "0.15%",
+  "value": 0.15
  },
  "aum": {
-  "display": "$82.09 M",
-  "value": 82087057.02,
-  "asOfDate": "Dec 22 2026",
+  "display": "$82.10 M",
+  "value": 82095004.36,
+  "asOfDate": "Dec 23 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 2.99,
-  "dividendYieldText": "2.99%",
+  "dividendYield": 3.23,
+  "dividendYieldText": "3.23%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": null,
   "secYieldText": "—",
@@ -74,7 +74,7 @@
  "returns": {
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 2.44,
+   "ytd": 2.45,
    "yr1": 2.76,
    "yr3": 3.39,
    "yr5": 0.8,
@@ -159,6 +159,10 @@
    [
     "12/01/2026",
     "0.068"
+   ],
+   [
+    "12/22/2026",
+    "0.064"
    ]
   ]
  },

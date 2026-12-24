@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-physical-silver-shares-etf-us0032641088",
-  "nav": 38.9382,
-  "navDate": "2026-12-22"
+  "nav": 39.23207,
+  "navDate": "2026-12-23"
  },
  "legalStructure": "1933 Act",
  "identifiers": {
@@ -43,9 +43,9 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$38.94",
-  "value": 38.9382,
-  "asOfDate": "Dec 22 2026"
+  "display": "$39.23",
+  "value": 39.23207,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
   "display": "$39.36",
@@ -53,13 +53,13 @@
   "asOfDate": "Dec 22 2026"
  },
  "premiumDiscount": {
-  "display": "1.08%",
-  "value": 1.08
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$2,908.68 M",
-  "value": 2908683232.53,
-  "asOfDate": "Dec 22 2026",
+  "display": "$2,930.64 M",
+  "value": 2930635511.6,
+  "asOfDate": "Dec 23 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
