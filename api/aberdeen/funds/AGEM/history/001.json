@@ -2,7 +2,7 @@
  "ticker": "AGEM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 465,
+ "totalRows": 466,
  "headers": [
   "Date",
   "Close",
@@ -2799,6 +2799,12 @@
    "Close": "42.819",
    "Adj Close": "42.82",
    "Volume": "45200"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "43.099998",
+   "Adj Close": "43.1",
+   "Volume": "39348"
   }
  ]
 }

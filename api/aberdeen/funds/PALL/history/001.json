@@ -2,7 +2,7 @@
  "ticker": "PALL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4266,
+ "totalRows": 4267,
  "headers": [
   "Date",
   "Close",
