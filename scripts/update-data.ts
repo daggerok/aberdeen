@@ -1,9 +1,10 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -93,11 +94,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +283,7 @@ const SEC_FUND_TICKERS_URL = 'https://www.sec.gov/files/company_tickers_mf.json'
 const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json';
 const SEC_UA_DEFAULT = '';
 
-const API_ROOT = new URL('../api/aberdeen/', import.meta.url);
+const API_ROOT = new URL('../api/aberdeen/', pathToFileURL(__filename).href);
 const INDEX_FILE = new URL('index.json', API_ROOT);
 const STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -1169,7 +1170,7 @@ export function parseCatalog(overview: JsonRecord[], prices: JsonRecord[]): Cata
       fundPage:fundPageUrl(p.name, sc.isin), nav:numberOrNull(sc.nav), navDate:isoDate(sc.date),
     });
   }
-  return [...funds.values()].sort((a,b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a,b) => a.ticker.localeCompare(b.ticker));
 }
 function basePayload(fund: CatalogFund, detail: JsonRecord = {}): JsonRecord {
   return {
@@ -1403,7 +1404,7 @@ export function mergeHistory(previous:JsonRecord[], fresh:ChartDay[]):JsonRecord
     if (prior&&priorAdj!==null&&row['Adj Close']!==prior['Adj Close']&&Math.abs(raw-priorAdj)<=0.005+ADJ_CLOSE_NOISE) row['Adj Close']=prior['Adj Close'];
     byDate.set(day.date,row);
   }
-  return [...byDate].sort(([a],[b])=>a.localeCompare(b)).map(([,row])=>row);
+  return Array.from(byDate).sort(([a],[b])=>a.localeCompare(b)).map(([,row])=>row);
 }
 function chartDaysFromRows(rows:JsonRecord[]):ChartDay[] {
   return rows.flatMap(row=>{
@@ -1420,7 +1421,7 @@ function previousDividends(meta:JsonRecord):Array<{epoch:number;amount:number}> 
 function mergeDividends(old:JsonRecord,chart:ParsedChart|null):Array<{epoch:number;amount:number}> {
   const byDate=new Map(previousDividends(old).map(d=>[epochToIsoDate(d.epoch),d]));
   for (const d of chart?.dividends??[]) byDate.set(epochToIsoDate(d.epoch),d);
-  return [...byDate.values()].sort((a,b)=>a.epoch-b.epoch);
+  return Array.from(byDate.values()).sort((a,b)=>a.epoch-b.epoch);
 }
 /** Display dates ("Aug 31 2026"), ISO and US dates -> YYYY-MM-DD, or null. */
 export function displayDateToIso(value:unknown):string|null {
@@ -1545,7 +1546,7 @@ async function processFund(fund:CatalogFund,config:UpdaterConfig,previousIndex:J
   });
   const hasPublished=Object.keys(old).length>0&&Boolean(previousIndex.ticker);
   if (failed.length) {
-    const reason=`source failed: ${[...new Set(failed)].join(', ')}`;
+    const reason=`source failed: ${Array.from(new Set(failed)).join(', ')}`;
     // Fund-level consistency: fully updated or fully kept as published.
     if (hasPublished) return {status:'kept',row:previousIndex,reason};
     throw new Error(`${ticker}: ${reason}; nothing published to keep`);
@@ -1734,7 +1735,7 @@ export function resolveControls(file:unknown={},advanced:unknown={},inputs:unkno
 }
 export async function runtimeControls(env:Record<string,string|undefined>):Promise<Record<string,string>> {
   let file:unknown={};
-  try {file=JSON.parse(await readFile(new URL('./update-data.config.json',import.meta.url),'utf8'));}
+  try {file=JSON.parse(await readFile(new URL('./update-data.config.json',pathToFileURL(__filename).href),'utf8'));}
   catch(e) {if((e as NodeJS.ErrnoException).code!=='ENOENT')throw e;}
   return resolveControls(file,{}, {},env);
 }
@@ -1761,7 +1762,7 @@ export async function main(env:Record<string,string|undefined>=process.env):Prom
   if (!catalog) {
     console.warn('[ catalog   ] official source unavailable/skipped — using published provider identities');
     catalog=[];
-    for (const [ticker,row] of oldFunds) {
+    for (const [ticker,row] of Array.from(oldFunds)) {
       const meta=await readJson(new URL(`funds/${ticker}/meta.json`,API_ROOT));
       if (meta?.providerIds) catalog.push(meta.providerIds);
       // A catalog-only row (nothing published) has no identity to update from: it stays listed as it is.
@@ -1823,7 +1824,7 @@ export async function main(env:Record<string,string|undefined>=process.env):Prom
   const candleRows=candlesTap(chartFetch);
   const rangeRows=priceRangesTap(candleRows.fetchChart);
   const benchRows=benchmarkTap(rangeRows.fetchChart,benchmarks);
-  const funds=await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT,markClosedFunds([...result.values()].map(withYieldBasis).sort((a,b)=>a.ticker.localeCompare(b.ticker)),CLOSED_FUNDS))), {
+  const funds=await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT,markClosedFunds(Array.from(result.values()).map(withYieldBasis).sort((a,b)=>a.ticker.localeCompare(b.ticker)),CLOSED_FUNDS))), {
     fetchChart:benchRows.fetchChart,
     tickers:config.skipYahoo?[]:updated,
     previous:previousRows,concurrency:config.concurrency,
@@ -1853,13 +1854,19 @@ export async function main(env:Record<string,string|undefined>=process.env):Prom
   // Non-zero when anything failed, or when every examined fund failed or was kept because a source failed.
   if(failures||(examined>0&&kept===examined))process.exitCode=1;
 }
-if(import.meta.main){
+async function runCli(): Promise<void> {
   if(process.argv.some(a=>a==='--help'||a==='-h')){
     console.log('abrdn ETF updater — bun scripts/update-data.ts\nCanonical environment controls (ABERDEEN_ aliases accepted):');
     outputPrintConfig('abrdn effective configuration',readConfig(await runtimeControls(process.env)));
     console.log('Defaults: scripts/update-data.config.json; explicit environment overrides the file. Actions: file < advanced JSON < individual inputs.');
     console.log('Ranges: min:max (inclusive, AND). AUM: amounts with K/M/B/T or nano/micro/small/mid/large.\nMAX_FETCHES=0: full pass/reset cursor; positive: resumable batch that counts funds passing the filters.\nTICKERS: comma/space/semicolon-separated allowlist (an unknown ticker is an error); others keep published data.\nREQUEST_SLEEP: seconds between request starts, paced per worker lane. CONCURRENCY: parallel fund workers (about N times the request rate).\nHISTORY_RANGE: max or Ny; merges with prior history. SKIP_*: skip provider.\nSTORE_RAW_DOWNLOADS: source JSON snapshots. SEC_UA: real identifying contact.\nVERBOSE=1: per-request fallback diagnostics.\nUSE_SYSTEM_CA: auto (restart once with Bun --use-system-ca on an untrusted-certificate error), true or false.');
   }else await main().catch(e=>{console.error(`[ done      ] ${errorMessage(e)}`);process.exitCode=1;});
+}
+if (require.main === module) {
+  runCli().catch((error: unknown) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo
