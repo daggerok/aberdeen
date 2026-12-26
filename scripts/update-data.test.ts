@@ -1,6 +1,8 @@
 /// <reference types="bun" />
+import { pathToFileURL } from 'node:url';
 import { describe, test, expect, beforeEach, afterEach } from 'bun:test';
 import { readFile, mkdir, mkdtemp, cp, rm } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
@@ -13,9 +15,9 @@ import {
   cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
-const root = (path: string) => new URL(`../${path}`, import.meta.url);
+const root = (path: string) => new URL(`../${path}`, pathToFileURL(__filename).href);
 const read = (path: string) => readFile(root(path), 'utf8');
-const file = JSON.parse(await read('scripts/update-data.config.json'));
+const file = JSON.parse(readFileSync(root('scripts/update-data.config.json'), 'utf8'));
 
 // Every test starts from the same state: pinned zone, no leaked exit code, original fetch and timers.
 const realFetch = globalThis.fetch;
@@ -163,7 +165,7 @@ async function runScenario(body: string, env: Record<string, string> = {}): Prom
   const dir = await mkdtemp(join(tmpdir(), 'aberdeen-scenario-'));
   try {
     await mkdir(join(dir, 'scripts'));
-    await cp(new URL('update-data.ts', import.meta.url), join(dir, 'scripts/update-data.ts'));
+    await cp(new URL('update-data.ts', pathToFileURL(__filename).href), join(dir, 'scripts/update-data.ts'));
     await Bun.write(join(dir, 'runner.ts'), `${PRELUDE}\n${body}`);
     return await spawnText([process.execPath, 'runner.ts'], { cwd: dir, env: cleanEnv(env) });
   } finally { await rm(dir, { recursive: true, force: true }); }
@@ -247,7 +249,7 @@ describe('controls 2', () => {
     try {
       await mkdir(join(dir, 'scripts'));
       await mkdir(join(dir, 'other-cwd'));
-      await cp(new URL('update-data.ts', import.meta.url), join(dir, 'scripts/update-data.ts'));
+      await cp(new URL('update-data.ts', pathToFileURL(__filename).href), join(dir, 'scripts/update-data.ts'));
       await Bun.write(join(dir, 'scripts/update-data.config.json'), JSON.stringify({ CONCURRENCY: 7, TICKERS: 'AGEM' }));
       // Decoys: neither the repository root nor the current directory may win.
       await Bun.write(join(dir, 'update-data.config.json'), JSON.stringify({ CONCURRENCY: 9 }));
