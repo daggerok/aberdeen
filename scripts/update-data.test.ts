@@ -721,8 +721,10 @@ ok(await run({ SKIP_ABERDEEN: '1', SKIP_YAHOO: '1', TICKERS: 'AGEM' }) === 0 && 
 // the first good refresh reads nothing from the catalog-only rows: the same meta and row as a fund published from scratch
 S.fail = () => false; globalThis.fetch = served;
 ok(await run() === 0, 'good refresh');
-// published content without the index stamps: every meta.json plus the index rows
-const content = async () => JSON.stringify(JSON.parse(await snap()).map(([f, t]) => [f, f.endsWith('index.json') ? JSON.parse(t).funds : JSON.parse(t)]));
+// published content without the run stamps: every published file, only the rows of index.json.
+// generatedAt is the clock of each run (to the second): the two runs may fall in different seconds
+const unstamped = (k, v) => k === 'generatedAt' ? '<run time>' : v;
+const content = async () => JSON.stringify(JSON.parse(await snap()).map(([f, t]) => [f, f.endsWith('index.json') ? JSON.parse(t).funds : JSON.parse(t, unstamped)]));
 const refreshed = await content(), rowsAfter = (await idx()).funds;
 ok(rowsAfter.every(f => f.dataFile === './funds/' + f.ticker + '/meta.json' && f.asOfDate !== '—' && f.holdings + f.history > 0), 'refreshed rows ' + JSON.stringify(rowsAfter));
 (await import('node:fs')).rmSync('api', { recursive: true });
