@@ -22,8 +22,8 @@
   "assetClass": "Fixed Income",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-ultra-short-municipal-income-active-etf-us0030222741",
-  "nav": 25.9331,
-  "navDate": "2026-12-24"
+  "nav": 25.9548,
+  "navDate": "2026-12-30"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,23 +43,23 @@
   "net": 0.25
  },
  "nav": {
-  "display": "$25.93",
-  "value": 25.9331,
-  "asOfDate": "Dec 24 2026"
+  "display": "$25.95",
+  "value": 25.9548,
+  "asOfDate": "Dec 30 2026"
  },
  "marketPrice": {
-  "display": "$25.97",
-  "value": 25.97,
-  "asOfDate": "Dec 24 2026"
+  "display": "$25.98",
+  "value": 25.985,
+  "asOfDate": "Dec 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.14%",
-  "value": 0.14
+  "display": "0.12%",
+  "value": 0.12
  },
  "aum": {
-  "display": "$82.10 M",
-  "value": 82104800.74,
-  "asOfDate": "Dec 24 2026",
+  "display": "$88.66 M",
+  "value": 88662051.55,
+  "asOfDate": "Dec 30 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
@@ -171,9 +171,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 84,
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
+  "totalRows": 87,
+  "asOfDate": "2026-12-30",
+  "asOf": "Dec 30 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -182,8 +182,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 297,
-  "asOf": "Dec 24 2026",
+  "totalRows": 300,
+  "asOf": "Dec 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

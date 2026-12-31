@@ -2,7 +2,7 @@
  "ticker": "SGOL",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4351,
+ "totalRows": 4354,
  "headers": [
   "Date",
   "Close",
@@ -2115,6 +2115,24 @@
    "Close": "34.529999",
    "Adj Close": "34.53",
    "Volume": "965500"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "34.18",
+   "Adj Close": "34.18",
+   "Volume": "1987000"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "33.68",
+   "Adj Close": "33.68",
+   "Volume": "2052600"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "33.48",
+   "Adj Close": "33.48",
+   "Volume": "2590500"
   }
  ]
 }

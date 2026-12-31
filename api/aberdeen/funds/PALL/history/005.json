@@ -2,7 +2,7 @@
  "ticker": "PALL",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4267,
+ "totalRows": 4270,
  "headers": [
   "Date",
   "Close",
@@ -1611,6 +1611,24 @@
    "Close": "16.860001",
    "Adj Close": "16.86",
    "Volume": "361600"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "16.75",
+   "Adj Close": "16.75",
+   "Volume": "762900"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "16.639999",
+   "Adj Close": "16.64",
+   "Volume": "1325900"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "16.280001",
+   "Adj Close": "16.28",
+   "Volume": "748200"
   }
  ]
 }
