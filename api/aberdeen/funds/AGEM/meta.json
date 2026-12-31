@@ -143,9 +143,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 99,
-  "asOfDate": "2026-12-30",
-  "asOf": "Dec 30 2026",
+  "totalRows": 100,
+  "asOfDate": "2026-12-31",
+  "asOf": "Dec 31 2026",
   "source": "aberdeeninvestments.com dailyHoldings (holdingType=2)",
   "status": "available"
  },
@@ -154,8 +154,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 469,
-  "asOf": "Dec 30 2026",
+  "totalRows": 470,
+  "asOf": "Dec 31 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
