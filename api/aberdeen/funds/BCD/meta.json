@@ -22,8 +22,8 @@
   "assetClass": "Alternatives",
   "correlationFundRangeId": "490e0dc7-c056-1ea5-6242-b256d7f40d94",
   "fundPage": "https://www.aberdeeninvestments.com/en-us/investor/funds/view-all-funds/abrdn-bloomberg-all-commodity-longer-dated-strategy-k-1-free-etf-us0032612030",
-  "nav": 25.9308,
-  "navDate": "2026-12-30"
+  "nav": 0,
+  "navDate": "2026-12-31"
  },
  "legalStructure": "1940 Act",
  "identifiers": {
@@ -43,28 +43,28 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$25.93",
-  "value": 25.9308,
-  "asOfDate": "Dec 30 2026"
+  "display": "$0.00",
+  "value": 0,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$25.96",
-  "value": 25.96,
-  "asOfDate": "Dec 30 2026"
+  "display": "$26.52",
+  "value": 26.52,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.11%",
-  "value": 0.11
+  "display": "—",
+  "value": null
  },
  "aum": {
-  "display": "$287.83 M",
-  "value": 287832221.81,
-  "asOfDate": "Dec 30 2026",
+  "display": "$293.63 M",
+  "value": 293631263.03,
+  "asOfDate": "Dec 31 2026",
   "source": "aberdeeninvestments.com fundDetailsKeyInformation"
  },
  "yields": {
-  "dividendYield": 30.21,
-  "dividendYieldText": "30.21%",
+  "dividendYield": 29.57,
+  "dividendYieldText": "29.57%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": null,
   "secYieldText": "—",
